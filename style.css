@@ -60,7 +60,7 @@
     box-shadow:0 8px 20px rgba(46,64,50,0.08);
     border:none;
     overflow:hidden;
-    transition:transform 0.3s ease, box-shadow 0.3s ease;
+    transition:transform 0.4s ease, box-shadow 0.4s ease;
   }
   
   .card:hover{
@@ -82,8 +82,16 @@
     color:var(--verde-musgo);
     font-weight:700;
   }
-  
 
+  .btn-primary {
+    background-color: #16ca94;
+    border: none;
+  }
+  
+  .btn-primary:hover {
+    background-color: #94d145;
+  }
+  
   .btn-main{
     background:var(--verde-musgo);
     color:var(--branco);
